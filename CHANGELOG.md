@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.21](https://github.com/xoiram/kobodl-rs/compare/v0.1.20...v0.1.21) (2026-11-30)
+
+
+### Chores
+
+* **deps:** lock file maintenance ([#56](https://github.com/xoiram/kobodl-rs/issues/56)) ([7cfcd38](https://github.com/xoiram/kobodl-rs/commit/7cfcd381c0686125c853dab0fa7afbdf9beab8f1))
+* **deps:** lock file maintenance ([#58](https://github.com/xoiram/kobodl-rs/issues/58)) ([d4af47e](https://github.com/xoiram/kobodl-rs/commit/d4af47e0d8b6ef620eae26b7716bfabe18cee581))
+* **deps:** update all minor and patch dependencies ([#55](https://github.com/xoiram/kobodl-rs/issues/55)) ([984ba8c](https://github.com/xoiram/kobodl-rs/commit/984ba8cc4f0a55f8afa348fe93b6875f3ef86957))
+
 ## [0.1.20](https://github.com/xoiram/kobodl-rs/compare/v0.1.19...v0.1.20) (2026-11-23)
 
 
