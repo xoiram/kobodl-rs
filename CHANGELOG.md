@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.22](https://github.com/xoiram/kobodl-rs/compare/v0.1.21...v0.1.22) (2026-12-07)
+
+
+### Chores
+
+* **deps:** lock file maintenance ([#60](https://github.com/xoiram/kobodl-rs/issues/60)) ([2fa6600](https://github.com/xoiram/kobodl-rs/commit/2fa660022bcbc72c3c137dd66ec81cb4d8cfdac8))
+* **deps:** lock file maintenance ([#63](https://github.com/xoiram/kobodl-rs/issues/63)) ([22c4f9e](https://github.com/xoiram/kobodl-rs/commit/22c4f9e070d29bccf65da8a5c574bc8fe66e3e5e))
+* **deps:** update all minor and patch dependencies ([#59](https://github.com/xoiram/kobodl-rs/issues/59)) ([200a660](https://github.com/xoiram/kobodl-rs/commit/200a6604d3cb804639c57316e22c68e6b323b4d0))
+* **deps:** update rust crate serde_json to v1.0.157 ([#62](https://github.com/xoiram/kobodl-rs/issues/62)) ([25e89a6](https://github.com/xoiram/kobodl-rs/commit/25e89a6fa3327840f22583fdd0bc199b5d67c55c))
+
 ## [0.1.21](https://github.com/xoiram/kobodl-rs/compare/v0.1.20...v0.1.21) (2026-11-30)
 
 
