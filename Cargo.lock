@@ -946,7 +946,7 @@ dependencies = [
 
 [[package]]
 name = "kobo"
-version = "0.1.22"
+version = "0.1.23"
 dependencies = [
  "aes",
  "base64 0.23.1",
@@ -969,7 +969,7 @@ dependencies = [
 
 [[package]]
 name = "kobodl-web"
-version = "0.1.22"
+version = "0.1.23"
 dependencies = [
  "anyhow",
  "askama",
