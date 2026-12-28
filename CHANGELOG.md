@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.25](https://github.com/xoiram/kobodl-rs/compare/v0.1.24...v0.1.25) (2026-12-28)
+
+
+### Chores
+
+* **deps:** lock file maintenance ([#74](https://github.com/xoiram/kobodl-rs/issues/74)) ([68693c2](https://github.com/xoiram/kobodl-rs/commit/68693c2ff0f7f3643153c5bd315009a5d35a93b1))
+* **deps:** lock file maintenance ([#76](https://github.com/xoiram/kobodl-rs/issues/76)) ([a8ce313](https://github.com/xoiram/kobodl-rs/commit/a8ce3130f3debd1d5678d7fd4ef4f81a4255716f))
+* **deps:** lock file maintenance ([#78](https://github.com/xoiram/kobodl-rs/issues/78)) ([3c5c821](https://github.com/xoiram/kobodl-rs/commit/3c5c821910b577fd6b20232d2a5a2776a56c9d9a))
+* **deps:** update all minor and patch dependencies ([#71](https://github.com/xoiram/kobodl-rs/issues/71)) ([8b2a0bb](https://github.com/xoiram/kobodl-rs/commit/8b2a0bb8b4d110d2ac0a744f9bc16da08bebac3c))
+* **deps:** update rust crate thiserror to v2.0.26 ([#75](https://github.com/xoiram/kobodl-rs/issues/75)) ([8e7861f](https://github.com/xoiram/kobodl-rs/commit/8e7861f88968922c4cb88b0757291328706bee56))
+* **deps:** update rust crate thiserror to v2.0.27 ([#77](https://github.com/xoiram/kobodl-rs/issues/77)) ([840da63](https://github.com/xoiram/kobodl-rs/commit/840da6300c4266d82064c5cf104b7dd6fc6e2135))
+* **deps:** update rust to 1.101 ([#72](https://github.com/xoiram/kobodl-rs/issues/72)) ([e0f00bd](https://github.com/xoiram/kobodl-rs/commit/e0f00bd9bf8606e6a3becb5f127eeb81bf00e431))
+
 ## [0.1.24](https://github.com/xoiram/kobodl-rs/compare/v0.1.23...v0.1.24) (2026-12-21)
 
 
